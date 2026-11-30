@@ -476,6 +476,53 @@
    "youtube": null
   },
   {
+   "id": "cc086747-80cf-3318-97c3-77579e8f44a0",
+   "titulo": "The Musings of Miles",
+   "data": "1955-12",
+   "ano": "1955",
+   "capa": "https://coverartarchive.org/release/f89a8a88-6c25-485d-9e30-42ab0e3fb7f7/front-250",
+   "faixas": [
+    {
+     "n": 1,
+     "titulo": "Will You Still Be Mine?",
+     "duracao": "6:23"
+    },
+    {
+     "n": 2,
+     "titulo": "I See Your Face Before Me",
+     "duracao": "4:46"
+    },
+    {
+     "n": 3,
+     "titulo": "I Didn't",
+     "duracao": "6:06"
+    },
+    {
+     "n": 4,
+     "titulo": "A Gal in Calico",
+     "duracao": "5:18"
+    },
+    {
+     "n": 5,
+     "titulo": "A Night in Tunisia",
+     "duracao": "7:24"
+    },
+    {
+     "n": 6,
+     "titulo": "Green Haze",
+     "duracao": "5:50"
+    }
+   ],
+   "duracao_min": 36,
+   "critica": {},
+   "publico": null,
+   "publico_votos": 0,
+   "wikipedia": null,
+   "resumo_en": "",
+   "spotify": null,
+   "youtube": null
+  },
+  {
    "id": "2978c580-9123-3ca5-bf60-6a6e45ad2c4a",
    "titulo": "Blue Haze",
    "data": "1956",
@@ -2550,6 +2597,58 @@
    "publico_votos": 1,
    "wikipedia": "https://en.wikipedia.org/wiki/Rubberband_%28Miles_Davis_album%29",
    "resumo_en": "Rubberband is the final Miles Davis album, recorded in 1985 and released on Rhino Records and Warner Records on September 6, 2019. The album received mixed to positive reviews.",
+   "spotify": null,
+   "youtube": null
+  },
+  {
+   "id": "95c6cb8a-a7b1-433a-9e75-cea0d43d6701",
+   "titulo": "Copenhagen Live 1969",
+   "data": "2026-11-27",
+   "ano": "2026",
+   "capa": null,
+   "faixas": [
+    {
+     "n": 1,
+     "titulo": "Directions - Live In Copenhagen, 1969",
+     "duracao": "7:14"
+    },
+    {
+     "n": 2,
+     "titulo": "Miles Runs the Voodoo Down - Live In Copenhagen, 1969",
+     "duracao": "9:42"
+    },
+    {
+     "n": 3,
+     "titulo": "Bitches Brew - Live In Copenhagen, 1969",
+     "duracao": "15:50"
+    },
+    {
+     "n": 4,
+     "titulo": "Agitation - Live In Copenhagen, 1969",
+     "duracao": "10:22"
+    },
+    {
+     "n": 5,
+     "titulo": "I Fall In Love Too Easily - Live In Copenhagen, 1969",
+     "duracao": "3:37"
+    },
+    {
+     "n": 6,
+     "titulo": "Sanctuary - Live In Copenhagen, 1969",
+     "duracao": "3:42"
+    },
+    {
+     "n": 7,
+     "titulo": "It's About That Time / The Theme - Live In Copenhagen, 1969",
+     "duracao": "19:55"
+    }
+   ],
+   "duracao_min": 70,
+   "critica": {},
+   "publico": null,
+   "publico_votos": 0,
+   "wikipedia": null,
+   "resumo_en": "",
    "spotify": null,
    "youtube": null
   }
