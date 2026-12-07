@@ -3127,103 +3127,6 @@
    "youtube": null
   },
   {
-   "id": "92ea969a-0904-45df-aab9-2162522e9268",
-   "titulo": "Elvis in Demand",
-   "data": "1977",
-   "ano": "1977",
-   "capa": "https://coverartarchive.org/release/aece48c6-92dd-4aab-88bc-beaad355c2b2/front-250",
-   "faixas": [
-    {
-     "n": 1,
-     "titulo": "Suspicion",
-     "duracao": "2:35"
-    },
-    {
-     "n": 2,
-     "titulo": "Hi Heel Sneakers",
-     "duracao": "2:44"
-    },
-    {
-     "n": 3,
-     "titulo": "Got a Lot o’ Livin’ to Do",
-     "duracao": "2:33"
-    },
-    {
-     "n": 4,
-     "titulo": "Have I Told You Lately That I Love You",
-     "duracao": "2:32"
-    },
-    {
-     "n": 5,
-     "titulo": "Please Don’t Drag That String Around",
-     "duracao": "1:51"
-    },
-    {
-     "n": 6,
-     "titulo": "It’s Only Love",
-     "duracao": "2:38"
-    },
-    {
-     "n": 7,
-     "titulo": "The Sound of Your Cry",
-     "duracao": "3:13"
-    },
-    {
-     "n": 8,
-     "titulo": "Viva Las Vegas",
-     "duracao": "2:13"
-    },
-    {
-     "n": 9,
-     "titulo": "Do Not Disturb",
-     "duracao": "1:55"
-    },
-    {
-     "n": 10,
-     "titulo": "Tomorrow Is a Long Time",
-     "duracao": "5:19"
-    },
-    {
-     "n": 11,
-     "titulo": "Long Lonely Highway",
-     "duracao": "2:20"
-    },
-    {
-     "n": 12,
-     "titulo": "Puppet on a String",
-     "duracao": "2:40"
-    },
-    {
-     "n": 13,
-     "titulo": "The First Time I Ever Saw Your Face",
-     "duracao": "3:41"
-    },
-    {
-     "n": 14,
-     "titulo": "Summer Kisses Winter Tears",
-     "duracao": "2:22"
-    },
-    {
-     "n": 15,
-     "titulo": "It Hurts Me",
-     "duracao": "2:27"
-    },
-    {
-     "n": 16,
-     "titulo": "Let It Be Me",
-     "duracao": "3:31"
-    }
-   ],
-   "duracao_min": 45,
-   "critica": {},
-   "publico": null,
-   "publico_votos": 0,
-   "wikipedia": null,
-   "resumo_en": "",
-   "spotify": null,
-   "youtube": null
-  },
-  {
    "id": "a61b9898-0d5c-3850-a655-68dcc1462688",
    "titulo": "Moody Blue",
    "data": "1977",
@@ -3285,6 +3188,103 @@
    "critica": {},
    "publico": 6.8,
    "publico_votos": 5,
+   "wikipedia": null,
+   "resumo_en": "",
+   "spotify": null,
+   "youtube": null
+  },
+  {
+   "id": "a984e509-51fe-447c-a66b-28784cdb03dd",
+   "titulo": "Elvis in the movies",
+   "data": "1978",
+   "ano": "1978",
+   "capa": null,
+   "faixas": [
+    {
+     "n": 1,
+     "titulo": "Love Me Tender",
+     "duracao": "2:48"
+    },
+    {
+     "n": 2,
+     "titulo": "Loving You",
+     "duracao": "2:13"
+    },
+    {
+     "n": 3,
+     "titulo": "Jailhouse Rock",
+     "duracao": "2:33"
+    },
+    {
+     "n": 4,
+     "titulo": "King Creole",
+     "duracao": "2:11"
+    },
+    {
+     "n": 5,
+     "titulo": "Wooden Heart From 'g.I. Blues'",
+     "duracao": "2:04"
+    },
+    {
+     "n": 6,
+     "titulo": "Flaming Star",
+     "duracao": "2:25"
+    },
+    {
+     "n": 7,
+     "titulo": "Wild in the Country",
+     "duracao": "1:53"
+    },
+    {
+     "n": 8,
+     "titulo": "Rocka Hula Baby From 'Blue Hawaii'",
+     "duracao": "2:01"
+    },
+    {
+     "n": 9,
+     "titulo": "Return to Sender From 'Girls! Girls! Girls!'",
+     "duracao": "2:08"
+    },
+    {
+     "n": 10,
+     "titulo": "Bossa Nova Baby From 'Fun in Acapulco'",
+     "duracao": "2:07"
+    },
+    {
+     "n": 11,
+     "titulo": "Viva Las Vegas",
+     "duracao": "2:21"
+    },
+    {
+     "n": 12,
+     "titulo": "Kissin' Cousins",
+     "duracao": "2:13"
+    },
+    {
+     "n": 13,
+     "titulo": "Do the Clam From 'Girl Happy'",
+     "duracao": "3:21"
+    },
+    {
+     "n": 14,
+     "titulo": "Double Trouble",
+     "duracao": "1:39"
+    },
+    {
+     "n": 15,
+     "titulo": "Guitar Man",
+     "duracao": "2:14"
+    },
+    {
+     "n": 16,
+     "titulo": "It's a Wonderful World",
+     "duracao": "1:49"
+    }
+   ],
+   "duracao_min": 36,
+   "critica": {},
+   "publico": null,
+   "publico_votos": 0,
    "wikipedia": null,
    "resumo_en": "",
    "spotify": null,
