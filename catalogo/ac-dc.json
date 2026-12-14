@@ -137,77 +137,11 @@
    ],
    "duracao_min": 42,
    "critica": {},
-   "publico": 8.5,
-   "publico_votos": 17,
+   "publico": 8.4,
+   "publico_votos": 18,
    "wikipedia": "https://en.wikipedia.org/wiki/T.N.T._%28album%29",
    "resumo_en": "T.N.T. is the second studio album by Australian hard rock band AC/DC, released only in Australia and New Zealand on 1 December 1975. This was the band's first release with bassist Mark Evans and drummer Phil Rudd, although the last two tracks feature George Young and Tony Currenti, both of whom previously appeared on High Voltage.",
    "spotify": null,
-   "youtube": null
-  },
-  {
-   "id": "f30734f4-333c-344c-98e9-71174cc5ebde",
-   "titulo": "Dirty Deeds Done Dirt Cheap",
-   "data": "1976-09-20",
-   "ano": "1976",
-   "capa": "https://coverartarchive.org/release/946b9205-460e-4e33-b8a1-3146dcbaf518/front-250",
-   "faixas": [
-    {
-     "n": 1,
-     "titulo": "Dirty Deeds Done Dirt Cheap",
-     "duracao": "4:11"
-    },
-    {
-     "n": 2,
-     "titulo": "Love at First Feel",
-     "duracao": "3:10"
-    },
-    {
-     "n": 3,
-     "titulo": "Big Balls",
-     "duracao": "2:38"
-    },
-    {
-     "n": 4,
-     "titulo": "Rocker",
-     "duracao": "2:49"
-    },
-    {
-     "n": 5,
-     "titulo": "Problem Child",
-     "duracao": "5:44"
-    },
-    {
-     "n": 6,
-     "titulo": "There's Gonna Be Some Rockin'",
-     "duracao": "3:17"
-    },
-    {
-     "n": 7,
-     "titulo": "Ain't No Fun Waiting Round to Be a Millionaire",
-     "duracao": "7:29"
-    },
-    {
-     "n": 8,
-     "titulo": "Ride On",
-     "duracao": "5:49"
-    },
-    {
-     "n": 9,
-     "titulo": "Squealer",
-     "duracao": "5:14"
-    }
-   ],
-   "duracao_min": 40,
-   "critica": {
-    "allmusic": 10.0,
-    "media": 7.3,
-    "fontes": 7
-   },
-   "publico": 7.8,
-   "publico_votos": 27,
-   "wikipedia": "https://en.wikipedia.org/wiki/Dirty_Deeds_Done_Dirt_Cheap",
-   "resumo_en": "Dirty Deeds Done Dirt Cheap is the third studio album by Australian hard rock band AC/DC, originally released only in Europe, Australia and New Zealand in 1976. The album was not released in the United States until 1981, more than one year after lead singer Bon Scott's death. This was also AC/DC's first album in its entirety to be recorded with the same lineup, rather than including at least one track recorded with a different bassist or drummer.",
-   "spotify": "76mvVgXOde87B9aOzLXCOI",
    "youtube": null
   },
   {
@@ -340,6 +274,43 @@
    "wikipedia": "https://en.wikipedia.org/wiki/Powerage",
    "resumo_en": "Powerage is the fifth studio album by Australian hard rock band AC/DC, released on 5 May 1978 in the United Kingdom and 25 May 1978 in the United States, by Albert Productions and Atlantic Records. This was the band's first album to feature Cliff Williams on bass guitar, and it was also the first AC/DC album not to have a title track (aside from the Australia-only High Voltage album) and the first worldwide not to be released with a different album cover. Powerage was re-released in 2003 as part of the AC/DC Remasters series.",
    "spotify": "6fe6GcNZ2D06QhULBgmgJa",
+   "youtube": null
+  },
+  {
+   "id": "f070e302-96a0-455d-92d3-86312e11b5c3",
+   "titulo": "Girls Got Rhythm / If You Want Blood (You´ve Got It)",
+   "data": "1979",
+   "ano": "1979",
+   "capa": null,
+   "faixas": [
+    {
+     "n": 1,
+     "titulo": "Girls Got Rhythm",
+     "duracao": "3:23"
+    },
+    {
+     "n": 2,
+     "titulo": "If You Want Blood (You´ve Got It)",
+     "duracao": null
+    },
+    {
+     "n": 3,
+     "titulo": "Hell Ain´t A Bad Place To Be",
+     "duracao": null
+    },
+    {
+     "n": 4,
+     "titulo": "Rock N´Roll Damnation",
+     "duracao": null
+    }
+   ],
+   "duracao_min": 3,
+   "critica": {},
+   "publico": null,
+   "publico_votos": 0,
+   "wikipedia": null,
+   "resumo_en": "",
+   "spotify": null,
    "youtube": null
   },
   {
@@ -616,6 +587,48 @@
    "wikipedia": "https://en.wikipedia.org/wiki/Flick_of_the_Switch",
    "resumo_en": "Flick of the Switch is the ninth studio album by Australian hard rock band AC/DC. The album was deemed a commercial disappointment after it failed to match the sales figures of the band's two previous releases, 1980's Back in Black and 1981's For Those About to Rock, and its release represented the beginning of the band's commercial decline. The third AC/DC album to feature lead vocalist Brian Johnson, the album is also the last to feature drummer Phil Rudd before his return on Ballbreaker (1995). The album was re-released in 2003 as part of the AC/DC Remasters series.",
    "spotify": "0ZD2tIjWo9fwzPndZ04wDY",
+   "youtube": null
+  },
+  {
+   "id": "5d535147-2316-4da1-9214-8772863499e8",
+   "titulo": "'74 Jailbreak",
+   "data": "1984",
+   "ano": "1984",
+   "capa": null,
+   "faixas": [
+    {
+     "n": 1,
+     "titulo": "Jailbreak",
+     "duracao": "4:40"
+    },
+    {
+     "n": 2,
+     "titulo": "You Ain't Got A Hold On Me",
+     "duracao": "3:30"
+    },
+    {
+     "n": 3,
+     "titulo": "Show Business",
+     "duracao": "4:43"
+    },
+    {
+     "n": 4,
+     "titulo": "Soul Stripper",
+     "duracao": "6:23"
+    },
+    {
+     "n": 5,
+     "titulo": "Baby, Please Don't Go**",
+     "duracao": "4:50"
+    }
+   ],
+   "duracao_min": 24,
+   "critica": {},
+   "publico": null,
+   "publico_votos": 0,
+   "wikipedia": null,
+   "resumo_en": "",
+   "spotify": null,
    "youtube": null
   },
   {

@@ -1439,33 +1439,6 @@
    "youtube": null
   },
   {
-   "id": "90341eb7-8dce-4150-a369-cc7b49913db8",
-   "titulo": "Journey to the Centre of the Earth",
-   "data": "1988",
-   "ano": "1988",
-   "capa": "https://coverartarchive.org/release/3288c240-2604-4782-8b6d-58d768794252/front-250",
-   "faixas": [
-    {
-     "n": 1,
-     "titulo": "The Journey / Recollection",
-     "duracao": "21:11"
-    },
-    {
-     "n": 2,
-     "titulo": "The Battle / The Forest",
-     "duracao": "18:57"
-    }
-   ],
-   "duracao_min": 40,
-   "critica": {},
-   "publico": null,
-   "publico_votos": 0,
-   "wikipedia": null,
-   "resumo_en": "",
-   "spotify": null,
-   "youtube": null
-  },
-  {
    "id": "f9eb0ca2-f478-3a64-9293-edb90ae9ecc6",
    "titulo": "Zodiaque",
    "data": "1988",
@@ -5185,48 +5158,6 @@
    "youtube": null
   },
   {
-   "id": "1ea7ae47-47ac-357d-8bf8-63b7034b4ecd",
-   "titulo": "Journey to the Centre of the Earth Plus",
-   "data": "2002",
-   "ano": "2002",
-   "capa": null,
-   "faixas": [
-    {
-     "n": 1,
-     "titulo": "Journey to the Centre of the Earth",
-     "duracao": "39:29"
-    },
-    {
-     "n": 2,
-     "titulo": "Catherine Parr",
-     "duracao": "4:15"
-    },
-    {
-     "n": 3,
-     "titulo": "Catherine Howard",
-     "duracao": "9:52"
-    },
-    {
-     "n": 4,
-     "titulo": "Anne Boleyn",
-     "duracao": "7:05"
-    },
-    {
-     "n": 5,
-     "titulo": "The American Advert Concerto",
-     "duracao": "5:07"
-    }
-   ],
-   "duracao_min": 66,
-   "critica": {},
-   "publico": null,
-   "publico_votos": 0,
-   "wikipedia": null,
-   "resumo_en": "",
-   "spotify": null,
-   "youtube": null
-  },
-  {
    "id": "3d7acf77-75aa-40c6-813f-cb26e25d4a9b",
    "titulo": "Rick Wakeman Live",
    "data": "2002",
@@ -6502,6 +6433,162 @@
    "publico_votos": 0,
    "wikipedia": null,
    "resumo_en": "",
+   "spotify": null,
+   "youtube": null
+  },
+  {
+   "id": "e4a4ce83-4a2f-41aa-9d62-cf0e7cf17ad3",
+   "titulo": "Journey to the Centre of the Earth",
+   "data": "2012-11-20",
+   "ano": "2012",
+   "capa": "https://coverartarchive.org/release/61e85ac0-de01-4cde-8368-70e11ac526c7/front-250",
+   "faixas": [
+    {
+     "n": 1,
+     "titulo": "The Preface",
+     "duracao": "1:09"
+    },
+    {
+     "n": 2,
+     "titulo": "The Journey Overture",
+     "duracao": "2:25"
+    },
+    {
+     "n": 3,
+     "titulo": "Journey's Dawn",
+     "duracao": "3:38"
+    },
+    {
+     "n": 4,
+     "titulo": "Crystals",
+     "duracao": "0:33"
+    },
+    {
+     "n": 5,
+     "titulo": "The Gothic Cathedral",
+     "duracao": "1:06"
+    },
+    {
+     "n": 6,
+     "titulo": "A Quest for Water",
+     "duracao": "1:18"
+    },
+    {
+     "n": 7,
+     "titulo": "The Hansbach",
+     "duracao": "2:54"
+    },
+    {
+     "n": 8,
+     "titulo": "Fervent Prayer",
+     "duracao": "0:41"
+    },
+    {
+     "n": 9,
+     "titulo": "The Recollection",
+     "duracao": "2:32"
+    },
+    {
+     "n": 10,
+     "titulo": "Lost & Found",
+     "duracao": "0:44"
+    },
+    {
+     "n": 11,
+     "titulo": "Echoes",
+     "duracao": "3:49"
+    },
+    {
+     "n": 12,
+     "titulo": "4 Miles",
+     "duracao": "0:17"
+    },
+    {
+     "n": 13,
+     "titulo": "The Reunion",
+     "duracao": "2:42"
+    },
+    {
+     "n": 14,
+     "titulo": "A New Vista",
+     "duracao": "0:49"
+    },
+    {
+     "n": 15,
+     "titulo": "A World Within a World",
+     "duracao": "2:13"
+    },
+    {
+     "n": 16,
+     "titulo": "The Raft",
+     "duracao": "1:06"
+    },
+    {
+     "n": 17,
+     "titulo": "The Battle",
+     "duracao": "5:55"
+    },
+    {
+     "n": 18,
+     "titulo": "Cumulus Clouds",
+     "duracao": "0:37"
+    },
+    {
+     "n": 19,
+     "titulo": "The Storm",
+     "duracao": "2:01"
+    },
+    {
+     "n": 20,
+     "titulo": "The Cemetery",
+     "duracao": "1:28"
+    },
+    {
+     "n": 21,
+     "titulo": "Quaternary Man",
+     "duracao": "4:49"
+    },
+    {
+     "n": 22,
+     "titulo": "Mastodons",
+     "duracao": "0:53"
+    },
+    {
+     "n": 23,
+     "titulo": "The Forest",
+     "duracao": "2:30"
+    },
+    {
+     "n": 24,
+     "titulo": "Ages of Man",
+     "duracao": "1:55"
+    },
+    {
+     "n": 25,
+     "titulo": "The Tunnel",
+     "duracao": "1:53"
+    },
+    {
+     "n": 26,
+     "titulo": "Hall of the Mountain King",
+     "duracao": "0:52"
+    },
+    {
+     "n": 27,
+     "titulo": "Mount Etna",
+     "duracao": "3:17"
+    }
+   ],
+   "duracao_min": 54,
+   "critica": {
+    "allmusic": 8.0,
+    "media": 8.0,
+    "fontes": 1
+   },
+   "publico": null,
+   "publico_votos": 0,
+   "wikipedia": "https://en.wikipedia.org/wiki/Journey_to_the_Centre_of_the_Earth_%28album%29",
+   "resumo_en": "Journey to the Centre of the Earth is a live album and third overall by English keyboardist Rick Wakeman, released on 3 May 1974 by A&M Records. It was recorded in concert at the Royal Festival Hall in London, England on 18 January 1974, staged for the premiere of his symphonic rock adaptation of Jules Verne's 1864 science-fiction novel of the same name. It tells the story of Professor Lidinbrook, his nephew Axel, and their guide Hans, who follow a passage to the Earth's centre originally discovered by Arne Saknussemm, an Icelandic alchemist. He performs with the London Symphony Orchestra and English Chamber Choir conducted by David Measham, and a group of former pub bandmates and session musicians which became his own rock band, the English Rock Ensemble. Actor David Hemmings narrates the story.\nWakeman had wanted to make the album as early as 1971, but shelved it until he had completed his first album, The Six Wives of Henry VIII (1973), and had written some music for it. He was inspired by Sergei Prokofiev's Peter and the Wolf, which featured a narrator and the music depicting the action, and felt Verne's novel was ideal for a musical adaptation. After Measham and show producer ",
    "spotify": null,
    "youtube": null
   },
